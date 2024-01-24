@@ -28,7 +28,7 @@ Repita:
 
 Execute o número desejado de repetições.
 Dicas Importantes:
-
+Veja Tambem: https://sejaatleta.com/exercicios/musculacao/
 Use uma carga que permita uma boa forma e controle do movimento.
 Evite balançar o corpo para gerar impulso. O movimento deve ser controlado.
 Mantenha a postura correta para evitar lesões nas costas.
